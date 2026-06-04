@@ -1,0 +1,48 @@
+# ─── Java / Maven ─────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# ─── IDE ──────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+
+# ─── Spring Boot ──────────────────────────────────────────────
+*.log
+spring-shell.log
+
+# ─── Node / React ─────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# ─── Docker ───────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── Environment / Secrets ────────────────────────────────────
+.env
+.env.local
+*.env.local
+
+# ─── Mac ──────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V9
+.Trashes
+
+# ─── Test Reports ─────────────────────────────────────────────
+surefire-reports/
